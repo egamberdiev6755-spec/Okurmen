@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+        img{
+            display: block;
+            height: 80vh;
+            border: 25px dashed black;
+            border-radius: 15px;
+            background-color: blue;
+
+        }
+        .next{
+            float: right;
+        }
+    </style>
+    <script>
+        let surottor=[
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Corl0207_%2828225976491%29.jpg/1280px-Corl0207_%2828225976491%29.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKewdsSs--8V4AbVJgvnZD6G5zdZnmFFqXkAHBvfTgbQ&s=10",
+         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj33MPhPOl1uOw6ZVtls8S1VOO7q15V9jMgsSB7m34nA&s=10",
+     ]
+     let aktiv = 0
+     function next(){
+        let kaldyk=aktiv %3
+        document.getElementById
+        ("slide").src=surottor
+        [kaldyk]
+        aktiv=aktiv+1
+     }
+     function back(){
+        let kaldyk=(aktiv %3 + 2)
+        document.getElementById
+        ("slide").src=surottor[kaldyk]
+        aktiv=aktiv-1
+     }
+    </script>
+</head>
+<body>
+    <img alt="foto" id="slide">
+    <button class="next" onclick="next()">Next Image</button>
+    <button class="back" onclick="back()">Prev Image</button>
+    
+</body>
+</html>
+<!-- https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Corl0207_%2828225976491%29.jpg/1280px-Corl0207_%2828225976491%29.jpg
+
+    https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKewdsSs--8V4AbVJgvnZD6G5zdZnmFFqXkAHBvfTgbQ&s=10
+
+    https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj33MPhPOl1uOw6ZVtls8S1VOO7q15V9jMgsSB7m34nA&s=10 -->
